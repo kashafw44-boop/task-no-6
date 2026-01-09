@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rule The Exchange</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #5b7df7, #7b9cf7);
+    color: black;
+}
+
+/* container */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+h1 {
+    color: #fff;
+    font-size: 2rem;
+    margin-bottom: 50px;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-bottom: 80px;
+}
+
+/* CARD */
+.card {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    text-align: left;
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 14px 30px rgba(0,0,0,0.2);
+}
+
+.card img {
+    width: 60px;
+    height: 60px;
+}
+
+.card h3 {
+    margin: 0 0 10px;
+    font-size: 1.2rem;
+}
+
+.card p {
+    margin: 0;
+    font-size: 0.95rem;
+    color: #666;
+}
+
+/* CTA */
+.cta {
+    color: #fff;
+    position: relative;
+}
+
+.cta h2 {
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+}
+
+.cta button {
+    background-color: #5ec27d;
+    border: none;
+    padding: 15px 40px;
+    color: #fff;
+    font-size: 1rem;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cta button:hover {
+    background-color: #4bb067;
+}
+
+/* WAVE */
+.wave {
+    position: absolute;
+    bottom: -80px;
+    left: 0;
+    width: 100%;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Rule The Exchange</h1>
+
+    <div class="grid">
+        <!-- CARD 1 -->
+        <div class="card">
+            <img src="https://img.icons8.com/fluency/96/book.png" alt="Knowledge Base">
+            <div>
+                <h3>Knowledge Base</h3>
+                <p>
+                    Sharpen up your trading know-how with our comprehensive
+                    Knowledge Base containing helpful instructions and tutorials.
+                </p>
+            </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="card">
+            <img src="https://img.icons8.com/fluency/96/chat.png" alt="Support">
+            <div>
+                <h3>24/7 Support</h3>
+                <p>
+                    We're here for you when you need us with 24/7 Support
+                    via both live chat and help desk.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA -->
+    <div class="cta">
+        <h2>You'll wonder how you ever lived without us</h2>
+        <button>Get Started for Free</button>
+
+        <!-- SVG WAVE -->
+        <svg class="wave" viewBox="0 0 1440 320">
+            <path fill="#ffffff33"
+              d="M0,192L48,176C96,160,192,128,288,144C384,160,480,224,576,234.7C672,245,768,203,864,176C960,149,1056,139,1152,154.7C1248,171,1344,213,1392,234.7L1440,256L1440,320L0,320Z">
+            </path>
+        </svg>
+    </div>
+</div>
+
+</body>
+</html>
